@@ -1,0 +1,10 @@
+{
+  "name": "philips-interio-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "media": "node scripts/media.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "optionalDependencies": { "ffmpeg-static": "^5.2.0" }
+}
